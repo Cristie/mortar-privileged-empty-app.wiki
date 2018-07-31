@@ -1,1 +1,1 @@
-Welcome to the mortar-privileged-empty-app wiki!
+Welcome to the https://github.com/Cristie/mortar-privileged-empty-app[mortar-privileged-empty-app] Wiki.
